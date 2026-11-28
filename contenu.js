@@ -827,5 +827,23 @@ const CLASSES = [
    }
   ],
   "capytale": []
+ },
+ {
+  "id": "autre",
+  "nom": "Autre",
+  "couleur": "#5b6470",
+  "cours": [
+   {
+    "num": null,
+    "titre": "Méthodes de rédaction",
+    "fichiers": [
+     {
+      "nom": "Fiche rédaction n° 1 – Dérivabilité et continuité",
+      "fichier": "pdf/autre/methodes-de-redaction/fiche-redaction-1-derivabilite-et-continuite.pdf",
+      "note": "1re et Tle Spé"
+     }
+    ]
+   }
+  ]
  }
 ];

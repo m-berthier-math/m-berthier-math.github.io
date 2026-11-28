@@ -6,11 +6,11 @@ Site statique publié par GitHub Pages sur https://m-berthier-math.github.io (br
 - `index.html` : la page (apparence, onglets). On ne la modifie que pour un changement d'apparence.
 - `contenu.js` : tout le contenu, dans la constante `CLASSES`. C'est ici qu'on ajoute ou modifie.
 - `pdf/<classe>/chNN-titre-du-chapitre/nom-du-fichier.pdf` : les PDF.
-  Dossiers de classe : `2nde`, `1spe`, `tspe`, `1stmg`, `tstmg`.
+  Dossiers de classe : `2nde`, `1spe`, `tspe`, `1stmg`, `tstmg`, `autre`.
 - `.nojekyll` : à garder.
 
 ## Classes (`id` dans contenu.js → nom affiché)
-seconde → 2nde · premiere-spe → 1re Spé · terminale-spe → Tle Spé · premiere-stmg → 1re STMG · terminale-stmg → Tle STMG
+seconde → 2nde · premiere-spe → 1re Spé · terminale-spe → Tle Spé · premiere-stmg → 1re STMG · terminale-stmg → Tle STMG · autre → Autre (divers documents, rubriques sans numéro, pas de clé `capytale` : l'onglet n'affiche alors pas le choix Cours / Capytale ; ex. rubrique « Méthodes de rédaction » dans `pdf/autre/methodes-de-redaction/`)
 
 ## Format des données
 - Cours : `{ "num": 3, "titre": "Limites de fonctions", "fichiers": [ { "nom": "Cours - Limites de fonctions", "fichier": "pdf/tspe/ch03-limites-de-fonctions/cours-limites-de-fonctions.pdf" } ] }`

@@ -96,6 +96,7 @@ function read(){
   let [cid, vue] = [h.replace(/-(cours|capytale)$/,""), (h.match(/-(cours|capytale)$/)||[])[1]];
   if(!CLASSES.some(c=>c.id===cid)){ try{ cid = localStorage.getItem("classe") || ""; }catch(e){} }
   if(!CLASSES.some(c=>c.id===cid)) cid = CLASSES[0].id;
+  if(!CLASSES.find(c=>c.id===cid).capytale) vue = "cours";
   return { cid, vue: vue || "cours" };
 }
 function go(cid, vue){ location.hash = cid + "-" + vue; }
@@ -109,9 +110,11 @@ function render(){
   tabs.innerHTML = CLASSES.map(c =>
     `<button role="tab" style="--t:${esc(c.couleur)}" data-c="${esc(c.id)}" aria-selected="${c.id===cid}">${esc(c.nom)}</button>`).join("");
 
+  const simple = !cl.capytale; // onglet sans Capytale (ex. « Autre ») : pas de choix Cours / Capytale
   const chap = vue === "cours" ? cl.cours : cl.capytale;
   const nb = (l) => l.length ? l.length + (l.length > 1 ? " chapitres" : " chapitre") : "bientôt";
-  let html = `<div class="bar"></div>
+  let html = simple ? `<div class="bar"></div>
+  <h2>${esc(cl.nom)}</h2>` : `<div class="bar"></div>
   <div class="choices">
     <button class="choice" data-v="cours" aria-pressed="${vue==="cours"}">${icoCours}<div><b>Cours</b><span>Cours et exercices en PDF · ${nb(cl.cours)}</span></div></button>
     <button class="choice" data-v="capytale" aria-pressed="${vue==="capytale"}">${icoCapy}<div><b>Capytale</b><span>Activités en ligne · ${nb(cl.capytale)}</span></div></button>
