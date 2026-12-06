@@ -683,6 +683,26 @@ const CLASSES = [
   "couleur": "#c97c00",
   "cours": [
    {
+    "num": 1,
+    "titre": "Suites numériques",
+    "fichiers": [
+     {
+      "nom": "Cours - Suites numériques",
+      "fichier": "pdf/1stmg/ch01-suites-numeriques/cours-suites-numeriques.pdf"
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "titre": "Probabilité conditionnelle",
+    "fichiers": [
+     {
+      "nom": "Cours - Probabilité conditionnelle",
+      "fichier": "pdf/1stmg/ch02-probabilite-conditionnelle/cours-probabilite-conditionnelle.pdf"
+     }
+    ]
+   },
+   {
     "num": 3,
     "titre": "Fonctions de la variable réelle : Lecture graphique",
     "fichiers": [
@@ -692,16 +712,6 @@ const CLASSES = [
      }
     ]
    },
-   {
-    "num": null,
-    "titre": "Suites numériques",
-    "fichiers": [
-     {
-      "nom": "Suites numériques",
-      "fichier": "pdf/1stmg/suites-numeriques/suites-numeriques.pdf"
-     }
-    ]
-   }
   ],
   "capytale": [
    {
