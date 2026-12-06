@@ -683,6 +683,16 @@ const CLASSES = [
   "couleur": "#c97c00",
   "cours": [
    {
+    "num": 3,
+    "titre": "Fonctions de la variable réelle : Lecture graphique",
+    "fichiers": [
+     {
+      "nom": "Cours - Fonctions de la variable réelle : Lecture graphique",
+      "fichier": "pdf/1stmg/ch03-fonctions-de-la-variable-reelle-lecture-graphique/cours-fonctions-de-la-variable-reelle-lecture-graphique.pdf"
+     }
+    ]
+   },
+   {
     "num": null,
     "titre": "Suites numériques",
     "fichiers": [
