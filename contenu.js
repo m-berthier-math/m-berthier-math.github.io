@@ -719,24 +719,16 @@ const CLASSES = [
     "titre": "Automatismes",
     "liens": [
      {
-      "nom": "Automatisme 1 - Comparer des nombres",
-      "url": "https://capytale2.ac-paris.fr/web/c/9c5e-11726469/mln"
+      "nom": "Automatisme 1 - Diagnostic",
+      "url": "https://capytale2.ac-paris.fr/web/c/f3f4-13445060/mln"
      },
      {
-      "nom": "Automatisme 2 - Augmentation en pourcentage",
-      "url": "https://capytale2.ac-paris.fr/web/c/3b12-11889307/mln"
+      "nom": "Automatisme 2 - Fractions",
+      "url": "https://capytale2.ac-paris.fr/web/c/ff0a-13445144/mln"
      },
      {
-      "nom": "Automatisme 3 - Probabilité",
-      "url": "https://capytale2.ac-paris.fr/web/c/c31f-12062849/mln"
-     },
-     {
-      "nom": "Automatisme 4 - Proportion",
-      "url": "https://capytale2.ac-paris.fr/web/c/711e-12242062/mln"
-     },
-     {
-      "nom": "Automatisme 5 - Fonctions",
-      "url": "https://capytale2.ac-paris.fr/web/c/17c0-12692858/mln"
+      "nom": "Automatisme 3 - Puissances, écriture scientifique, ordres de grandeur",
+      "url": "https://capytale2.ac-paris.fr/web/c/e397-13445294/mln"
      }
     ]
    }
