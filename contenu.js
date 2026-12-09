@@ -203,6 +203,20 @@ const CLASSES = [
       ]
      }
     ]
+   },
+   {
+    "num": null,
+    "titre": "Python",
+    "liens": [
+     {
+      "nom": "Partie 1 - Cours : opérations et variables",
+      "url": "https://capytale2.ac-paris.fr/web/c/ead0-13516062/mln"
+     },
+     {
+      "nom": "Partie 1 - Exercices : opérations et variables",
+      "url": "https://capytale2.ac-paris.fr/web/c/eb9c-13516788/mln"
+     }
+    ]
    }
   ]
  },
@@ -361,6 +375,16 @@ const CLASSES = [
      {
       "nom": "Révisions - Suites",
       "url": "https://capytale2.ac-paris.fr/web/c/583e-13122993/mln"
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "titre": "Probabilité conditionnelle",
+    "liens": [
+     {
+      "nom": "Révisions - Probabilité conditionnelle",
+      "url": "https://capytale2.ac-paris.fr/web/c/f754-13515457/mln"
      }
     ]
    }
