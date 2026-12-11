@@ -882,6 +882,11 @@ const CLASSES = [
       "nom": "Fiche rédaction n° 2 – Les quantificateurs",
       "fichier": "pdf/autre/methodes-de-redaction/fiche-redaction-2-les-quantificateurs.pdf",
       "note": "1re et Tle Spé"
+     },
+     {
+      "nom": "Fiche rédaction n° 3 – Définir u et v pour utiliser une formule",
+      "fichier": "pdf/autre/methodes-de-redaction/fiche-redaction-3-definir-u-et-v.pdf",
+      "note": "1re et Tle Spé"
      }
     ]
    }
