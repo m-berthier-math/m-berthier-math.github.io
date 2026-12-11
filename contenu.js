@@ -877,6 +877,11 @@ const CLASSES = [
       "nom": "Fiche rédaction n° 1 – Dérivabilité et continuité",
       "fichier": "pdf/autre/methodes-de-redaction/fiche-redaction-1-derivabilite-et-continuite.pdf",
       "note": "1re et Tle Spé"
+     },
+     {
+      "nom": "Fiche rédaction n° 2 – Les quantificateurs",
+      "fichier": "pdf/autre/methodes-de-redaction/fiche-redaction-2-les-quantificateurs.pdf",
+      "note": "1re et Tle Spé"
      }
     ]
    }
