@@ -215,6 +215,14 @@ const CLASSES = [
      {
       "nom": "Partie 1 - Exercices : opérations et variables",
       "url": "https://capytale2.ac-paris.fr/web/c/eb9c-13516788/mln"
+     },
+     {
+      "nom": "Partie 2 - Cours : les fonctions",
+      "url": "https://capytale2.ac-paris.fr/web/c/748a-13742525/mln"
+     },
+     {
+      "nom": "Partie 2 - Exercices : les fonctions",
+      "url": "https://capytale2.ac-paris.fr/web/c/bebc-13742612/mln"
      }
     ]
    }
